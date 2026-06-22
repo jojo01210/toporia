@@ -17,8 +17,8 @@ import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
 import numpy as np
 
-from morpho.core.config import LoadCase, TopOptConfig, apply_param
-from morpho.core.runner import run_single as _run_single
+from toporia.core.config import LoadCase, TopOptConfig, apply_param
+from toporia.core.runner import run_single as _run_single
 
 
 def sweep_2d(row_param, row_min, row_max, n_rows,

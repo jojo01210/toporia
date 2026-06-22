@@ -22,7 +22,7 @@
 #
 # Two ways to use:
 #   1. python Sensitivity.py           → uses config in main()
-#   2. from morpho.functions.Sensitivity import sensitivity_field  → call from GUI
+#   2. from toporia.functions.Sensitivity import sensitivity_field  → call from GUI
 
 
 import csv
@@ -33,8 +33,8 @@ import matplotlib.pyplot as plt
 from matplotlib.colors import TwoSlopeNorm
 import numpy as np
 
-from morpho.core.config import TopOptConfig, LoadCase, apply_param
-from morpho.core.runner import run_single as _run_single
+from toporia.core.config import TopOptConfig, LoadCase, apply_param
+from toporia.core.runner import run_single as _run_single
 
 
 def sensitivity_field(param_key, base_value, gap, base_config, on_iteration=None):

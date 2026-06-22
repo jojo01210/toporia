@@ -9,7 +9,7 @@
 
 from dataclasses import replace
 
-from morpho.core.config import EnforcedArea, TopOptConfig
+from toporia.core.config import EnforcedArea, TopOptConfig
 from .drone_arm import get_config as _get_drone_arm_config
 
 

@@ -42,7 +42,7 @@ class MainWindow(QMainWindow):
 
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Morpho — Topology Optimisation")
+        self.setWindowTitle("Toporia — Topology Optimisation")
         self.resize(1280, 820)
 
         # QSplitter lets the user drag the divider between left and right panels.
@@ -54,7 +54,7 @@ class MainWindow(QMainWindow):
         ll = QVBoxLayout(left); ll.setSpacing(6)
 
         # Configuration row: selects the problem geometry and default solver settings.
-        from morpho.problems import CONFIGURATIONS, DEFAULT_PROBLEM as DEFAULT_CONFIGURATION
+        from toporia.problems import CONFIGURATIONS, DEFAULT_PROBLEM as DEFAULT_CONFIGURATION
         crow = QHBoxLayout()
         crow.addWidget(QLabel("Configuration:"))
         self.config_combo = QComboBox()
@@ -132,7 +132,7 @@ class MainWindow(QMainWindow):
 
     def _on_config_changed(self, name):
         """Load a configuration preset: update self._base_cfg and populate the widgets."""
-        from morpho.problems import get_config
+        from toporia.problems import get_config
         try:
             cfg = get_config(name)
         except Exception as e:

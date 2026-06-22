@@ -219,7 +219,7 @@ class LoadCaseRow(QWidget):
 
     def get(self):
         """Read spinbox values and return a LoadCase dataclass instance."""
-        from config import LoadCase
+        from toporia.core.config import LoadCase
         return LoadCase(Fmag=self.fmag.value(), Fa=self.fa.value(), weight=self.weight.value())
 
 

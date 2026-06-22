@@ -3,7 +3,7 @@
 # Each name here is one mode that appears in the GUI's Mode dropdown.
 # Import from here when you need programmatic access to multiple modes at once.
 #
-#   from morpho.functions import run_one, sweep, sensitivity_field, ...
+#   from toporia.functions import run_one, sweep, sensitivity_field, ...
 
 from .Run_one          import run_one
 from .sweep            import sweep

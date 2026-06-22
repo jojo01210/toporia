@@ -4,7 +4,7 @@
 # Fixed:   two central mounting holes (bolted to the frame)
 # Load:    eight motor-attachment holes, equal +x and +y load cases
 
-from morpho.core.config import TopOptConfig, LoadCase, HoleConfig
+from toporia.core.config import TopOptConfig, LoadCase, HoleConfig
 
 
 def get_config() -> TopOptConfig:

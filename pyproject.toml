@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.backends.legacy:build"
 
 [project]
-name = "morpho-topopt"
+name = "toporia"
 version = "0.1.0"
 description = "Open-source topology optimisation platform with benchmarks and a live GUI"
 readme = "README.md"
@@ -23,8 +23,8 @@ dependencies = [
 dev = ["pytest>=7", "ruff"]
 
 [project.scripts]
-morpho = "morpho.gui:launch"
+toporia = "toporia.gui:launch"
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["morpho*"]
+include = ["toporia*"]

@@ -22,8 +22,8 @@ import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
 import numpy as np
 
-from morpho.core.config import TopOptConfig, LoadCase, apply_param
-from morpho.functions.Sensitivity import sensitivity_field as _sensitivity_field
+from toporia.core.config import TopOptConfig, LoadCase, apply_param
+from toporia.functions.Sensitivity import sensitivity_field as _sensitivity_field
 
 
 # ── 1-D sensitivity sweep ─────────────────────────────────────────────────────

@@ -5,7 +5,7 @@
 
 import time
 
-from morpho.methods import make_method
+from toporia.methods import make_method
 from .problem import RectangularProblem
 from .results import ResultStore
 

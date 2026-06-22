@@ -5,6 +5,6 @@ Usage:
     python main.py
 """
 
-from morpho.gui import launch
+from toporia.gui import launch
 
 launch()

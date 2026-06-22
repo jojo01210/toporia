@@ -6,7 +6,7 @@
 #
 # Two ways to use:
 #   1. python sweep.py          → uses the config at the bottom of this file
-#   2. from morpho.functions.sweep import sweep  → call sweep() from the GUI with any config
+#   2. from toporia.functions.sweep import sweep  → call sweep() from the GUI with any config
 
 
 from dataclasses import replace   # creates a modified copy of a dataclass
@@ -17,8 +17,8 @@ import matplotlib.pyplot as plt
 import matplotlib.image as mpimg   # reading PNG files back in for grid assembly
 import numpy as np
 
-from morpho.core.config import LoadCase, TopOptConfig, apply_param  # apply_param handles lc0.Fmag style keys
-from morpho.core.runner import run_single as _run_single
+from toporia.core.config import LoadCase, TopOptConfig, apply_param  # apply_param handles lc0.Fmag style keys
+from toporia.core.runner import run_single as _run_single
 
 
 def sweep(parameter, min_val, max_val, n_rows, n_cols, base_config,

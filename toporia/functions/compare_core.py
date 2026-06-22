@@ -16,7 +16,7 @@ import matplotlib.pyplot as plt
 from matplotlib.gridspec import GridSpec
 import numpy as np
 
-from morpho.core.runner import run_single as _run_single
+from toporia.core.runner import run_single as _run_single
 
 
 # ── Colour constants ──────────────────────────────────────────────────────────

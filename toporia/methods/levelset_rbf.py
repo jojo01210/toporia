@@ -67,7 +67,7 @@ class LevelSetRBFMethod(OptimizationMethod):
             return problem   # mesh is small enough; use as-is
 
         from copy import copy
-        from morpho.core.problem import RectangularProblem
+        from toporia.core.problem import RectangularProblem
         cfg   = copy(config)
         # Solve for the m that gives exactly ls_max_nodes nodes: n = (Lx*m+1)(Ly*m+1) ≈ Lx*Ly*m²
         cfg.m = 0.95 * np.sqrt(config.ls_max_nodes / (config.Lx * config.Ly))

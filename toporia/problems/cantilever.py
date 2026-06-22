@@ -18,7 +18,7 @@
 #   (0, Ly) ─── top-left    (Lx, Ly) ─── top-right
 #   (0,  0) ─── bottom-left (Lx,  0) ─── bottom-right
 
-from morpho.core.config import TopOptConfig, LoadCase, EdgeConstraint, PointLoad
+from toporia.core.config import TopOptConfig, LoadCase, EdgeConstraint, PointLoad
 
 
 def get_config() -> TopOptConfig:

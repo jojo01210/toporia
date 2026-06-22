@@ -7,7 +7,7 @@
 # Coordinate convention:
 #   xy origin is the bottom-left corner, matching the displayed density fields.
 
-from morpho.core.config import TopOptConfig, LoadCase, PointConstraint, PointLoad
+from toporia.core.config import TopOptConfig, LoadCase, PointConstraint, PointLoad
 
 
 def get_config() -> TopOptConfig:

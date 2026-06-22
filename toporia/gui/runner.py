@@ -11,15 +11,15 @@
 import sys
 from pathlib import Path
 
-from morpho.core.config import TopOptConfig
-from morpho.functions.Run_one import run_one as _run_one
-from morpho.functions.sweep import sweep as _sweep
-from morpho.functions.sweep_2d import sweep_2d as _sweep_2d
-from morpho.functions.Compare_Two import compare_two as _compare_two
-from morpho.functions.CompareLoadCases import compare_load_cases as _compare_lc
-from morpho.functions.Sensitivity import sensitivity_field as _sensitivity_field
-from morpho.functions.SensitivitySweep import sensitivity_sweep as _sens_sweep
-from morpho.functions.SensitivitySweep import sensitivity_sweep_2d as _sens_sweep_2d
+from toporia.core.config import TopOptConfig
+from toporia.functions.Run_one import run_one as _run_one
+from toporia.functions.sweep import sweep as _sweep
+from toporia.functions.sweep_2d import sweep_2d as _sweep_2d
+from toporia.functions.Compare_Two import compare_two as _compare_two
+from toporia.functions.CompareLoadCases import compare_load_cases as _compare_lc
+from toporia.functions.Sensitivity import sensitivity_field as _sensitivity_field
+from toporia.functions.SensitivitySweep import sensitivity_sweep as _sens_sweep
+from toporia.functions.SensitivitySweep import sensitivity_sweep_2d as _sens_sweep_2d
 
 
 class _LogStream:
@@ -67,7 +67,7 @@ def build_config(core, lc, filters=None, base_cfg=None):
         kw["filter_specs"] = specs
     if base_cfg is None:
         try:
-            from morpho.problems import get_default_config
+            from toporia.problems import get_default_config
             base = get_default_config()
         except Exception:
             base = TopOptConfig()

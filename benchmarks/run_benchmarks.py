@@ -21,9 +21,9 @@ from pathlib import Path
 # Allow running directly: python benchmarks/run_benchmarks.py
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from morpho.core.config import TopOptConfig, LoadCase, EdgeConstraint, PointConstraint, PointLoad
-from morpho.core.runner import run_single
-from morpho.problems    import get_config
+from toporia.core.config import TopOptConfig, LoadCase, EdgeConstraint, PointConstraint, PointLoad
+from toporia.core.runner import run_single
+from toporia.problems    import get_config
 
 
 # ── Benchmark definitions ─────────────────────────────────────────────────────
@@ -68,8 +68,8 @@ def _run_one_benchmark(spec: dict) -> dict:
     density = run_single(cfg)
     elapsed = time.perf_counter() - t0
 
-    from morpho.core.problem import RectangularProblem
-    from morpho.methods.base import solve_fea
+    from toporia.core.problem import RectangularProblem
+    from toporia.methods.base import solve_fea
     _, _, compliance = solve_fea(RectangularProblem(cfg), cfg, density)
 
     volfrac = float(density.mean())

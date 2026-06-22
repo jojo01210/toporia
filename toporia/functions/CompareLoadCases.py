@@ -18,8 +18,8 @@
 from dataclasses import replace
 from pathlib import Path
 
-from morpho.core.config import TopOptConfig, LoadCase
-from morpho.functions.compare_core import compare_core
+from toporia.core.config import TopOptConfig, LoadCase
+from toporia.functions.compare_core import compare_core
 
 
 def compare_load_cases(load_cases_a, load_cases_b, base_config, on_iteration=None):

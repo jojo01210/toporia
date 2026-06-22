@@ -18,8 +18,8 @@
 from dataclasses import replace
 from pathlib import Path
 
-from morpho.core.config import TopOptConfig, LoadCase, apply_param
-from morpho.functions.compare_core import compare_core, COLOR_A, COLOR_B, COLOR_BOTH  # noqa: F401
+from toporia.core.config import TopOptConfig, LoadCase, apply_param
+from toporia.functions.compare_core import compare_core, COLOR_A, COLOR_B, COLOR_BOTH  # noqa: F401
 #   COLOR_* re-exported so existing  `from Compare_Two import _COLOR_A …`
 #   imports keep working after the refactor.
 _COLOR_A, _COLOR_B, _COLOR_BOTH = COLOR_A, COLOR_B, COLOR_BOTH

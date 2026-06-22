@@ -11,10 +11,10 @@ import time
 from dataclasses import replace
 import matplotlib.pyplot as plt
 
-from morpho.core.config import LoadCase, TopOptConfig
-from morpho.methods import make_method      # factory: returns the chosen algorithm object
-from morpho.core.problem import RectangularProblem as BracketProblem   # builds the FEA mesh from the config
-from morpho.core.results import ResultStore      # handles saving density PNGs and history
+from toporia.core.config import LoadCase, TopOptConfig
+from toporia.methods import make_method      # factory: returns the chosen algorithm object
+from toporia.core.problem import RectangularProblem as BracketProblem   # builds the FEA mesh from the config
+from toporia.core.results import ResultStore      # handles saving density PNGs and history
 
 
 def run_one(config, on_iteration=None):
@@ -76,7 +76,7 @@ def run_one(config, on_iteration=None):
 
 def main():
     # ── Edit this config to change what the standalone script runs ────────────
-    from morpho.problems import get_default_config
+    from toporia.problems import get_default_config
     config = replace(
         get_default_config(),
         method="density", m=1, volfrac=0.2,
